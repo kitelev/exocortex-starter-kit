@@ -8,7 +8,7 @@
 
 You're using the starter-kit and you hit this moment:
 
-> «Проект "Филиппины" — туда логически падает задача "Перевести деньги Киту". Но эта же задача имеет прямое отношение к стриму "Деньги и материальное". Как связать её со стримом, не дублируя заметку?»
+> «Проект "Поездка" — туда логически падает задача "Перевести деньги другу". Но эта же задача имеет прямое отношение к стриму "Финансы". Как связать её со стримом, не дублируя заметку?»
 
 And then, five minutes later, the follow-up:
 
@@ -31,10 +31,10 @@ exo__Instance_class:
 exo__Asset_label: "Перевод денег от Кита"
 exo__Asset_uid: task-fpp-money-transfer
 ems__Effort_parent:
-  - "[[project-phillipines|Проект Филиппины]]"
+  - "[[project-trip|Проект Поездка]]"
 ems__Effort_area:
-  - "[[area-money|Деньги и материальное]]"
-  - "[[area-phillipines|Филиппины]]"
+  - "[[area-money|Финансы]]"
+  - "[[area-trip|Поездка]]"
 exo__Asset_relates:
   - "[[area-people|Люди]]"
 ems__Effort_status: "[[753a44d5-846c-4b82-9196-4fd9a4d48777|ems__EffortStatusBacklog]]"
@@ -55,8 +55,8 @@ ems__Effort_status: "[[753a44d5-846c-4b82-9196-4fd9a4d48777|ems__EffortStatusBac
 
 When you open Local Graph (`Cmd+P → Graph view: Open local graph`) on the Task note, you see **one node** in the middle with edges to:
 
-- the Project (`Проект Филиппины`) — via `ems__Effort_parent`
-- both Areas (`Деньги и материальное`, `Филиппины`) — via `ems__Effort_area`
+- the Project (`Проект Поездка`) — via `ems__Effort_parent`
+- both Areas (`Финансы`, `Поездка`) — via `ems__Effort_area`
 - the «Люди» stream — via `exo__Asset_relates`
 
 Without the multi-area pattern, that same task would either live in only one of those clusters or need to be duplicated. One asset, four edges — that's the entire trick.
@@ -65,7 +65,7 @@ Without the multi-area pattern, that same task would either live in only one of 
 
 ## Dataview: cross-stream query
 
-«Show me every Task that touches the *Деньги и материальное* area, no matter which project owns it»:
+«Show me every Task that touches the *Финансы* area, no matter which project owns it»:
 
 ```dataview
 TABLE WITHOUT ID

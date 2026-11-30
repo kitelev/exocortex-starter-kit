@@ -65,4 +65,4 @@ Track it on [#2803](https://github.com/kitelev/exocortex/issues/2803). Report fr
 
 ---
 
-**Source of this guide:** Exocortex vault asset `37a88fda-74f3-4b26-bc93-8ebdac701c70` — Ваня Холькин, 2026-04-12 11:04: «Хочу напоминалки по задачам».
+**Source of this guide:** Exocortex vault asset `37a88fda-74f3-4b26-bc93-8ebdac701c70` — an early user, 2026-04-12 11:04: «Хочу напоминалки по задачам».
