@@ -26,6 +26,11 @@ jobs:
         run: npm ci
 
       - name: Privacy scanner
+        # The marker list lives in a repository secret, not in the public script.
+        # Pull requests from forks have no access to secrets: there the scanner warns and passes.
+        env:
+          PRIVACY_PATTERNS: ${{ secrets.PRIVACY_PATTERNS }}
+          PRIVACY_REQUIRE: ${{ (github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork != true) && '1' || '0' }}
         run: bash scripts/check-privacy.sh
 
       - name: Run journey validator + invariant integration tests
