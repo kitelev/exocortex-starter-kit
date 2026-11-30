@@ -4,7 +4,7 @@
 
 **Promise:** if you follow this document end-to-end, by minute 30 you will have a working Area → Project → Task hierarchy; by minute 60 you will know when to use a Task note vs a checkbox; by minute 90 you will have answered the question "what did I build this hour?" out loud and the mental model will stick.
 
-**Source of this walkthrough:** Ваня Холькин, 2026-04-12 — spent 1h 47m in self-remodeling loops (`08:10 → 09:57`) before the model clicked. This doc collapses that into 30 predictable minutes. [Issue #40](https://github.com/kitelev/exocortex-starter-kit/issues/40).
+**Source of this walkthrough:** an early user, 2026-04-12 — spent 1h 47m in self-remodeling loops (`08:10 → 09:57`) before the model clicked. This doc collapses that into 30 predictable minutes. [Issue #40](https://github.com/kitelev/exocortex-starter-kit/issues/40).
 
 **Before you start — three preconditions:**
 1. Obsidian is installed and open.

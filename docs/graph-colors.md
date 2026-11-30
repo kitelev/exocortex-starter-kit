@@ -4,7 +4,7 @@
 
 This page ships a pre-configured color-group preset that paints Exocortex classes in a **colorblind-safe** palette (Okabe-Ito). One-time install, then the graph reads like a semantic map instead of a grey cloud.
 
-**Source of this preset:** Ваня Холькин, 2026-04-12 11:12 — «Надо бы разобраться с цветами для наглядности». [Issue #39](https://github.com/kitelev/exocortex-starter-kit/issues/39).
+**Source of this preset:** an early user, 2026-04-12 11:12 — «Надо бы разобраться с цветами для наглядности». [Issue #39](https://github.com/kitelev/exocortex-starter-kit/issues/39).
 
 ## The palette
 

@@ -2,7 +2,7 @@
 
 *A copy-paste prompt that turns Claude into an Exocortex onboarding coach — because «попросил Claude декомпозировать» is how one real user went from confused to productive in 30 minutes.*
 
-> Source: written to close [issue #41](https://github.com/kitelev/exocortex-starter-kit/issues/41), based on a **signal, not a pain**, from vault asset `37a88fda-74f3-4b26-bc93-8ebdac701c70` (Ваня Холькин, 2026-04-12, 08:10 → 08:40).
+> Source: written to close [issue #41](https://github.com/kitelev/exocortex-starter-kit/issues/41), based on a **signal, not a pain**, from vault asset `37a88fda-74f3-4b26-bc93-8ebdac701c70` (an early user, 2026-04-12, 08:10 → 08:40).
 
 ## Why this exists
 
